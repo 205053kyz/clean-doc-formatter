@@ -3,8 +3,8 @@
   "displayName": "纯净文档排版助手",
   "description": "全局消除面向阅读文档中的 Markdown 原始符号与无意义装饰横线，基于 Windows 真实字形宽度实现非等宽字体下的 0 偏差多列对齐（.txt）或精美表格文档（.html）。",
   "version": "1.2.0",
-  "author": "kyz205053-dsh",
-  "repository": "https://github.com/kyz205053-dsh/clean-doc-formatter",
+  "author": "205053kyz",
+  "repository": "https://github.com/205053kyz/clean-doc-formatter",
   "suggestedPrompts": [
     "把当前对话里的知识点整理成一份无符号、无横线、列精准对齐的纯文本文档放到桌面",
     "将桌面上的 Markdown 文档转换为无原始符号的纯净对齐文档",

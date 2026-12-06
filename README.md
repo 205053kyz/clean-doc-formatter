@@ -14,13 +14,13 @@
 将本仓库克隆至 Antigravity 全局插件目录即可自动加载生效：
 
 ```bash
-git clone https://github.com/kyz205053-dsh/clean-doc-formatter.git ~/.gemini/config/plugins/clean-doc-formatter
+git clone https://github.com/205053kyz/clean-doc-formatter.git ~/.gemini/config/plugins/clean-doc-formatter
 ```
 
 Windows PowerShell：
 
 ```powershell
-git clone https://github.com/kyz205053-dsh/clean-doc-formatter.git "$env:USERPROFILE\.gemini\config\plugins\clean-doc-formatter"
+git clone https://github.com/205053kyz/clean-doc-formatter.git "$env:USERPROFILE\.gemini\config\plugins\clean-doc-formatter"
 ```
 
 ## 目录结构
